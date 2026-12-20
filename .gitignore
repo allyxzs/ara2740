@@ -1,0 +1,17 @@
+# OS and editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.swp
+*~
+
+# Local exports and field data
+*.local.json
+exports/
+field-notes-private/
+
+# Logs and temporary files
+*.log
+tmp/
+.cache/
